@@ -1,0 +1,12 @@
+﻿api:
+  listen: ":1984"
+
+rtsp:
+  listen: ":8556"
+
+webrtc:
+  listen: ":8555"
+
+streams:
+  impact-blinds:
+    - rtsp://127.0.0.1:8554/impact-blinds

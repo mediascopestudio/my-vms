@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root,
+  .theme-graphite {
+    --vms-canvas: #080a0d;
+    --vms-chrome: #181c22;
+    --vms-chrome-alt: #1f242c;
+    --vms-panel: #1a1f26;
+    --vms-panel-elevated: #232a34;
+    --vms-border: #2c3440;
+    --vms-border-strong: #3b4656;
+    --vms-text: #e6edf3;
+    --vms-text-muted: #93a1b2;
+    --vms-text-dim: #677586;
+    --vms-accent: #2ea8e6;
+    --vms-accent-soft: #193b52;
+    --vms-live: #2eb85c;
+    --vms-rec: #ef4444;
+    --vms-motion: #f59e0b;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+
+  .theme-midnight {
+    --vms-canvas: #060b14;
+    --vms-chrome: #0f1726;
+    --vms-chrome-alt: #152035;
+    --vms-panel: #111b2c;
+    --vms-panel-elevated: #19263d;
+    --vms-border: #22324d;
+    --vms-border-strong: #31476b;
+    --vms-text: #eaf1fa;
+    --vms-text-muted: #8ea3bf;
+    --vms-text-dim: #607592;
+    --vms-accent: #38bdf8;
+    --vms-accent-soft: #163759;
+    color-scheme: dark;
+  }
+
+  .theme-carbon {
+    --vms-canvas: #0a0a0b;
+    --vms-chrome: #161618;
+    --vms-chrome-alt: #1f1f22;
+    --vms-panel: #18181b;
+    --vms-panel-elevated: #242428;
+    --vms-border: #2f2f35;
+    --vms-border-strong: #42424b;
+    --vms-text: #f0f0f2;
+    --vms-text-muted: #a1a1aa;
+    --vms-text-dim: #71717a;
+    --vms-accent: #f59e0b;
+    --vms-accent-soft: #3d2c12;
+    color-scheme: dark;
+  }
+
+  .theme-light {
+    --vms-canvas: #cbd5e1;
+    --vms-chrome: #f1f5f9;
+    --vms-chrome-alt: #e2e8f0;
+    --vms-panel: #f8fafc;
+    --vms-panel-elevated: #ffffff;
+    --vms-border: #cbd5e1;
+    --vms-border-strong: #94a3b8;
+    --vms-text: #0f172a;
+    --vms-text-muted: #475569;
+    --vms-text-dim: #64748b;
+    --vms-accent: #0284c7;
+    --vms-accent-soft: #e0f2fe;
+    color-scheme: light;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--vms-canvas);
+    color: var(--vms-text);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--vms-accent);
+    outline-offset: 1px;
+  }
+}
+
+.font-display {
+  font-family: "Manrope", "DM Sans", system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.vms-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.vms-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.vms-scroll::-webkit-scrollbar-thumb {
+  background: var(--vms-border-strong);
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MediaScope VMS",
+  "description": "Professional multi-camera video management workspace with live wall layouts, interactive timeline playback, PTZ controls, event bookmarks, and local server/ONVIF database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
